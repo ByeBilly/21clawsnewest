@@ -1,0 +1,11 @@
+the project in the zip file here is set to run on port 3000. we need to change the port on this project to 4500 ok 
+, you would just update your vite.config.ts:
+code
+Ts
+export default defineConfig({
+  server: {
+    port: 4500,
+  }
+})
+Or in package.json for Vite: "dev": "vite --port 4500"
+please do this first 

@@ -1,0 +1,5 @@
+{
+  "maxConcurrentAgents": 6,
+  "maxDailyPaidCalls": 0,
+  "enforceBudget": true
+}

@@ -1,0 +1,5 @@
+{
+  "runtimeDir": "runtime",
+  "logLevel": "info",
+  "redactSensitiveFields": true
+}

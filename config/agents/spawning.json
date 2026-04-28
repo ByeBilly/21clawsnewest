@@ -1,0 +1,5 @@
+{
+  "spawnMode": "bounded",
+  "headApprovalRequired": true,
+  "specialistTtlMinutes": 60
+}

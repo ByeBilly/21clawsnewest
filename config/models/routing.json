@@ -1,0 +1,5 @@
+{
+  "routingPolicy": "cost-aware",
+  "preferFree": true,
+  "allowPaidFallback": false
+}

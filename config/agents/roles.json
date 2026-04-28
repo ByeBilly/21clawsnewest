@@ -1,0 +1,5 @@
+{
+  "oracle": "global-coordinator",
+  "heads": 5,
+  "specialists": 15
+}

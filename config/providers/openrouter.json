@@ -1,0 +1,5 @@
+{
+  "enabled": false,
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "apiKeyEnv": "OPENROUTER_API_KEY"
+}

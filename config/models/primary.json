@@ -1,0 +1,5 @@
+{
+  "defaultModel": "ollama:llama3.1",
+  "strategy": "local-first",
+  "timeoutMs": 45000
+}

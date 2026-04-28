@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "baseUrl": "http://localhost:11434",
+  "defaultModel": "llama3.1"
+}

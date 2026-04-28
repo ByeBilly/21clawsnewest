@@ -1,0 +1,5 @@
+{
+  "fallbackOrder": ["zero-token", "openrouter"],
+  "maxRetries": 2,
+  "cooldownSeconds": 20
+}

@@ -1,0 +1,25 @@
+# Dependencies and builds
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# Runtime artifacts
+runtime/
+**/sessions/
+**/cache/
+**/tmp/
+
+# Sensitive/auth artifacts
+**/auth*
+**/*token*
+**/*cookie*
+
+# OS files
+.DS_Store
