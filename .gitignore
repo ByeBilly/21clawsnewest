@@ -6,9 +6,16 @@ build/
 # Environment files
 .env
 .env.*
+.envrc
+.direnv/
 
 # Logs
 *.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
 
 # Runtime artifacts
 runtime/
@@ -20,6 +27,44 @@ runtime/
 **/auth*
 **/*token*
 **/*cookie*
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+secrets/
+
+# Browser/profile/session data
+.playwright/
+.browser/
+browser-data/
+user-data-dir/
+**/.auth/
+**/storageState*.json
+**/playwright/.auth/
+
+# Local databases and temp files
+*.sqlite
+*.sqlite3
+*.db
+*.swp
+*.swo
+*~
 
 # OS files
 .DS_Store
+Thumbs.db
+
+# Tooling/cache
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.turbo/
+.next/
+.cache/
